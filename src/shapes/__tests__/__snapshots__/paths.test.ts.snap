@@ -1,0 +1,25 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`L-shape path > renders with notch in TR 1`] = `"M 0 20 A 20 20 0 0 1 20 0 L 84 0 A 16 16 0 0 0 100 16 L 100 100 L 100 100 L 184 100 A 16 16 0 0 0 200 116 L 200 180 A 20 20 0 0 1 180 200 L 20 200 A 20 20 0 0 1 0 180 Z"`;
+
+exports[`L-shape path > renders with notch in each corner > notch-bl 1`] = `"M 0 10 A 10 10 0 0 1 10 0 L 90 0 A 10 10 0 0 1 100 10 L 100 90 A 10 10 0 0 1 90 100 L 48 100 A 8 8 0 0 0 40 92 L 40 70 A 10 10 0 0 1 30 60 L 8 60 A 8 8 0 0 0 0 52 Z"`;
+
+exports[`L-shape path > renders with notch in each corner > notch-br 1`] = `"M 0 10 A 10 10 0 0 1 10 0 L 90 0 A 10 10 0 0 1 100 10 L 100 52 A 8 8 0 0 0 92 60 L 70 60 A 10 10 0 0 1 60 70 L 60 92 A 8 8 0 0 0 52 100 L 10 100 A 10 10 0 0 1 0 90 Z"`;
+
+exports[`L-shape path > renders with notch in each corner > notch-tl 1`] = `"M 40 10 A 10 10 0 0 1 50 0 L 90 0 A 10 10 0 0 1 100 10 L 100 90 A 10 10 0 0 1 90 100 L 10 100 A 10 10 0 0 1 0 90 L 0 48 A 8 8 0 0 0 8 40 L 32 40 A 8 8 0 0 1 40 32 Z"`;
+
+exports[`L-shape path > renders with notch in each corner > notch-tr 1`] = `"M 0 10 A 10 10 0 0 1 10 0 L 52 0 A 8 8 0 0 0 60 8 L 60 30 A 10 10 0 0 1 70 40 L 92 40 A 8 8 0 0 0 100 48 L 100 90 A 10 10 0 0 1 90 100 L 10 100 A 10 10 0 0 1 0 90 Z"`;
+
+exports[`circle path > renders a circle 1`] = `"M 0 50 A 50 50 0 1 0 100 50 A 50 50 0 1 0 0 50 Z"`;
+
+exports[`circle path > renders an ellipse 1`] = `"M 10 70 A 100 50 0 1 0 210 70 A 100 50 0 1 0 10 70 Z"`;
+
+exports[`rect path > clamps radii that exceed half the size 1`] = `"M 25 0 L 25 0 A 25 25 0 0 1 50 25 L 50 25 A 25 25 0 0 1 25 50 L 25 50 A 25 25 0 0 1 0 25 L 0 25 A 25 25 0 0 1 25 0 Z"`;
+
+exports[`rect path > renders a uniform-radius rect 1`] = `"M 16 0 L 84 0 A 16 16 0 0 1 100 16 L 100 84 A 16 16 0 0 1 84 100 L 16 100 A 16 16 0 0 1 0 84 L 0 16 A 16 16 0 0 1 16 0 Z"`;
+
+exports[`rect path > renders asymmetric corners 1`] = `"M 10 20 L 178 20 A 32 32 0 0 1 210 52 L 210 92 A 8 8 0 0 1 202 100 L 10 100 L 10 20 Z"`;
+
+exports[`stadium path > renders a horizontal stadium 1`] = `"M 40 0 L 160 0 A 40 40 0 0 1 200 40 L 200 40 A 40 40 0 0 1 160 80 L 40 80 A 40 40 0 0 1 0 40 L 0 40 A 40 40 0 0 1 40 0 Z"`;
+
+exports[`stadium path > renders a vertical stadium 1`] = `"M 40 0 L 40 0 A 40 40 0 0 1 80 40 L 80 160 A 40 40 0 0 1 40 200 L 40 200 A 40 40 0 0 1 0 160 L 0 40 A 40 40 0 0 1 40 0 Z"`;
